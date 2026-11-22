@@ -43,6 +43,7 @@ function TeacherShareContent({ activityId }) {
           <div className="flex flex-wrap gap-3">
             <DdakButton onClick={() => window.print()}>🖨️ QR 초대장 인쇄 / PDF 저장</DdakButton>
             <DdakButton variant="secondary" onClick={copyGuide}>📋 학생 안내문 복사</DdakButton>
+            <DdakButton variant="secondary" onClick={() => navigate(`/teacher/reveal/${activity.id}`)}>🎉 마지막 날 정체 공개식</DdakButton>
             <DdakButton variant="secondary" onClick={() => navigate('/')}>홈으로</DdakButton>
           </div>
         </div>

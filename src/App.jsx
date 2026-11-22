@@ -3,9 +3,9 @@ import { Toaster } from 'react-hot-toast'
 import { MotionConfig } from 'framer-motion'
 import Home from './pages/Home'
 import TeacherSetup from './pages/TeacherSetup'
-import Share from './pages/Share'
-import StudentReveal from './pages/StudentReveal'
+import LegacyNotice from './pages/LegacyNotice'
 import TeacherShare from './pages/TeacherShare'
+import TeacherReveal from './pages/TeacherReveal'
 import StudentAdventure from './pages/StudentAdventure'
 
 export default function App() {
@@ -18,9 +18,10 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/teacher" element={<TeacherSetup />} />
-        <Route path="/share/:encoded" element={<Share />} />
-        <Route path="/r/:encoded" element={<StudentReveal />} />
+        <Route path="/share/:encoded" element={<LegacyNotice />} />
+        <Route path="/r/:encoded" element={<LegacyNotice />} />
         <Route path="/teacher/share/:activityId" element={<TeacherShare />} />
+        <Route path="/teacher/reveal/:activityId" element={<TeacherReveal />} />
         <Route path="/s" element={<StudentAdventure />} />
         <Route path="/demo" element={<StudentAdventure />} />
       </Routes>

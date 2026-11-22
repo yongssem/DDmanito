@@ -33,13 +33,13 @@
 .ink-subcard { border: 2px solid var(--ink-line); border-radius: 16px; box-shadow: 3px 3px 0 var(--ink-shadow-color); background: var(--ink-paper); }
 .ink-badge { display: inline-block; border: 1.5px solid var(--ink-line); border-radius: 99px; padding: 5px 11px; background: var(--ink-pale); font-size: .75rem; font-weight: 700; line-height: 1.5; }
 .ink-button { min-height: 46px; padding: 12px 18px; border: 2.5px solid var(--ink-line); border-radius: 13px; background: var(--ink-paper); color: var(--ink-text); box-shadow: 0 3px 0 var(--ink-shadow-color); font-weight: 800; line-height: 1.5; cursor: pointer; transition: translate .12s, box-shadow .12s, background .12s; overflow-wrap: anywhere; }
-.ink-button:hover:not(:disabled) { background: var(--ink-pale); }
-.ink-button:active:not(:disabled) { translate: 0 3px; box-shadow: none; }
-.ink-button:disabled { opacity: .55; cursor: not-allowed; }
+.ink-button:hover:not([aria-disabled="true"]) { background: var(--ink-pale); }
+.ink-button:active:not([aria-disabled="true"]) { translate: 0 3px; box-shadow: none; }
+.ink-button[aria-disabled="true"] { opacity: .55; cursor: not-allowed; }
 .ink-primary { background: var(--ink-mint); color: var(--ink-text); }
-.ink-primary:hover:not(:disabled) { background: #b3ddce; }
+.ink-primary:hover:not([aria-disabled="true"]) { background: #b3ddce; }
 .ink-secondary { background: var(--ink-pale); font-weight: 700; }
-.ink-secondary:hover:not(:disabled) { background: #dfd6f3; }
+.ink-secondary:hover:not([aria-disabled="true"]) { background: #dfd6f3; }
 .ink-field { min-height: 46px; width: 100%; min-width: 0; padding: 12px 14px; border: 2px solid var(--ink-line); border-radius: 13px; background: var(--ink-paper); color: var(--ink-text); font-size: 1rem; font-weight: 500; line-height: 1.5; }
 .ink-field::placeholder { color: #67677d; opacity: 1; }
 .ink-field:focus { outline: 3px solid var(--ink-accent); outline-offset: 2px; }

@@ -101,3 +101,12 @@ export function missionForDay(day, duration) {
     : MISSIONS[(day - 1) % MISSIONS.length]
   return { emoji, title, description }
 }
+
+// 배지 기준(3·7·14개)을 활동 기간에 맞춰 줄인다. 14일 이상이면 기존 기준 그대로.
+export function badgeFor(count, duration) {
+  const need = (base) => Math.min(base, Math.max(1, Math.ceil(duration * base / 14)))
+  if (count >= need(14)) return '🏅 다정함의 달인'
+  if (count >= need(7)) return '🧭 우정 탐험가'
+  if (count >= need(3)) return '🌱 새싹 친구'
+  return '🌰 씨앗 친구'
+}

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import PixelGuide from './PixelGuide'
 import DdakCard from '../ddak/DdakCard'
 import DdakButton from '../ddak/DdakButton'
-import { activityDay, missionForDay, addDays } from '../../lib/missions'
+import { activityDay, missionForDay, addDays, badgeFor } from '../../lib/missions'
 
 const islands = [
   { emoji: '🏕️', name: '시작 캠프' }, { emoji: '🌳', name: '미소 숲' },
@@ -14,7 +14,7 @@ export default function MissionBoard({ data, today, completed, onComplete }) {
   const doneToday = completed.includes(today)
   const [opened, setOpened] = useState(doneToday)
   const count = completed.length
-  const badge = count >= 14 ? '🏅 다정함의 달인' : count >= 7 ? '🧭 우정 탐험가' : count >= 3 ? '🌱 새싹 친구' : '🌰 씨앗 친구'
+  const badge = badgeFor(count, state.duration)
   const currentIsland = Math.min(4, Math.floor(count / state.duration * 5))
   const mission = state.status === 'active' ? missionForDay(state.day, state.duration) : null
   return <section className="mission-dashboard" aria-label="나의 미션 여권">

@@ -28,6 +28,7 @@ export default function Home() {
           </div>
           <p className="text-xs mt-4">체험은 예시 이름으로 진행해요. 실제 학생 명단은 필요 없어요.</p>
         </div>
+        <div className="col-span-full order-last"><ReleaseNotes /></div>
         <div className="hero-world">
           <img src="/images/mumu-village.webp" width="1200" height="800" fetchPriority="high" decoding="async" alt="학교와 우체통, 꽃밭을 오솔길로 잇는 도트 마을. 비밀 친구들이 친절 미션을 하며 탐험해요." />
           <div className="hero-guide-path"><PixelGuide motion="walk" /></div>
@@ -69,7 +70,6 @@ export default function Home() {
         <p className="text-sm leading-relaxed mt-5">명단은 교사 브라우저에, 도장은 학생이 사용한 브라우저에 저장돼요. 다른 기기와 기록이 이어지지 않으니 같은 기기로 참여해주세요.</p>
         <p className="text-xs leading-relaxed mt-3">학생은 선생님께 받은 개인 QR로 입장해요. 개인 링크에는 본인과 챙겨줄 친구 정보가 들어 있으니 해당 학생에게만 전달해주세요.</p>
       </DdakCard>
-      <ReleaseNotes />
     </main>
   </DdakLayout>
 }
